@@ -63,7 +63,7 @@ const crmSolutions = [
     "Employee accounts & role-based access",
     "Centralised business dashboard"
   ],
-  url: "https://hotelcrm.nisstechnology.com/",
+  url: "https://stay.nisstechnology.com/",
   icon: IoBed,
   accent: "amber",
   tag: "Hospitality"
