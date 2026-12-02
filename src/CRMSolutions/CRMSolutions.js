@@ -30,7 +30,7 @@ const crmSolutions = [
     description:
       "Manage retail operations with connected tools for billing, inventory, purchases, customers and business reporting.",
     features: ["POS billing", "Inventory & purchases", "Customer management", "Sales reports & team tools"],
-    url: "https://retailcrm-three.vercel.app",
+    url: "https://finalretail.nisstechnology.com/",
     icon: IoBagHandle,
     accent: "blue",
     tag: "Retail"
