@@ -17,7 +17,7 @@ const crmSolutions = [
     description:
       "A focused management solution for clinics and therapy centres to organise appointments, patients, staff and day-to-day operations.",
     features: ["Patient management", "Appointments & treatment records", "Employee attendance", "Clinic operations dashboard"],
-    url: "https://app.punaraxistherapy.com",
+    url: "https://finalmedical.nisstechnology.com/",
     icon: IoHeart,
     accent: "rose",
     tag: "Healthcare"
