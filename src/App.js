@@ -53,6 +53,7 @@ import VendorAdmin from "./VendorAdmin/VendorAdmin";
 import VendorPackageAdmin from "./VendorPackageAdmin/VendorPackageAdmin";
 import OfferLetterGenerator from "./OfferLetterGenerator/OfferLetterGenerator";
 import CRMSolutions from './CRMSolutions/CRMSolutions';
+import Privacy from './Privacy/Privacy';
 function App() {
   return (
     <Router>
@@ -93,6 +94,7 @@ function App() {
              <Route path ="/tailor" element={<TailorPage />} />
              <Route path ="/bp" element={<BookingsPage />} />
               <Route path ="/tlogin" element={<TailorLogin />} />
+               <Route path ="/privacy" element={<Privacy/>} />
 <Route path ="/catering" element={<Catering />} />
 <Route path ="/laundry" element={<Laundry />} />
 <Route path ="/property" element={<Property />} />
